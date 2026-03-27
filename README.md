@@ -1,6 +1,6 @@
 # Hey, I'm Nasim
 
-**Founder at [@upfront-inc](https://github.com/upfront-inc) | Newport Beach, CA**
+**Newport Beach, CA**
 
 I build AI agents and automation systems that replace manual workflows in healthcare and beyond. I believe the best software is the kind nobody has to operate.
 
